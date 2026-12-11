@@ -13,110 +13,92 @@
 
 </div>
 
+
 ---
 
 ## About Me
 
-I'm a final-year Software Engineering student at McMaster University and an Applied AI Intern at Ericsson, with experience in artificial intelligence, full-stack development, software architecture, and cloud infrastructure.
+Final-year Software Engineering student at McMaster University and Applied AI Intern at Ericsson, passionate about AI/ML, software architecture, and scalable cloud applications.
 
-I enjoy building intelligent systems, exploring new technologies, and developing software that solves complex engineering problems.
-
-- Currently developing enterprise computer vision and MLOps applications at Ericsson.
-- Building **Keystone**, a capstone project discovery and management platform.
-- Interested in AI/ML, distributed systems, software architecture, and cloud computing.
-- Outside of engineering, I enjoy chess, soccer, and gaming.
+**Currently building:** Enterprise MLOps applications & Keystone  
+**Interests:** Artificial Intelligence, Distributed Systems, Chess, Soccer & Gaming
 
 ![Education](https://img.shields.io/badge/McMaster_University-Class_of_2027-7AA2F7?style=flat-square&labelColor=1A1B26)
 ![GPA](https://img.shields.io/badge/GPA-3.9%2F4.0-F776C6?style=flat-square&labelColor=1A1B26)
 
-
 ## Experience
 
-### Ericsson — Applied AI Intern
-`May 2025 – Present`
-
-Developing enterprise computer vision and MLOps applications, optimizing machine learning models, and building secure cloud infrastructure and automated CI/CD pipelines.
-
-### Independent Contractor — Software Developer
-`August 2024 – April 2025`
-
-Developed a healthcare application using C# .NET, WPF, and MySQL, integrating REST APIs for client communication.
-
-### iTechSkills Academy — IT Support Technician
-`June 2024 – August 2024`
-
-Provided technical support, performed computer hardware repairs, and developed educational courses covering AI and computer applications.
-
-### Endeavour Solutions — Junior Technical Consultant
-`May 2023 – August 2023`
-
-Developed ERP automation tools for Microsoft Dynamics GP using VB .NET, Azure SQL, and PowerShell, alongside technical documentation and business analytics.
+| Organization & Role | Timeline | Focus |
+| :--- | :--- | :--- |
+| **Ericsson** — Applied AI Intern | May 2025 – Present | Computer Vision, MLOps, Cloud & CI/CD |
+| **Independent Contractor** — Software Developer | Aug 2024 – Apr 2025 | Healthcare Software, .NET & REST APIs |
+| **iTechSkills Academy** — IT Support Technician | Jun 2024 – Aug 2024 | Hardware, IT Support & Education |
+| **Endeavour Solutions** — Junior Technical Consultant | May 2023 – Aug 2023 | ERP Automation, Azure SQL & Analytics |
 
 ## Featured Projects
 
-### Expected Goals (xG) Prediction
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-F776C6?style=flat-square)
-![Sports Analytics](https://img.shields.io/badge/Sports_Analytics-7AA2F7?style=flat-square)
+<h3>Expected Goals (xG) Prediction</h3>
 
-An end-to-end machine learning pipeline for predicting the probability of a soccer shot resulting in a goal.
+<img src="https://img.shields.io/badge/Machine_Learning-F776C6?style=flat-square" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/Sports_Analytics-7AA2F7?style=flat-square" alt="Sports Analytics"/>
 
-- Processed 107,911 shots from 4,235 matches.
-- Engineered 40 input features for model training.
-- Developed and evaluated logistic regression, feedforward neural network, and XGBoost models.
-- Conducted hyperparameter optimization and comparative model evaluation.
+<p>Predicting soccer scoring probabilities using logistic regression, neural networks, and XGBoost.</p>
 
-`Python` `PyTorch` `Scikit-learn` `XGBoost` `Pandas` `NumPy` `Matplotlib`
+<strong>107,911 shots · 40 features · 3 models</strong>
 
----
+<p><code>Python</code> <code>PyTorch</code> <code>Scikit-learn</code> <code>XGBoost</code> <code>Pandas</code> <code>NumPy</code> <code>Matplotlib</code></p>
 
-### Keystone
+</td>
+<td width="50%" valign="top">
 
-![Software Engineering](https://img.shields.io/badge/Software_Engineering-7AA2F7?style=flat-square)
-![Status](https://img.shields.io/badge/Status-In_Development-F776C6?style=flat-square&labelColor=1A1B26)
+<h3>Keystone</h3>
 
-A configurable capstone management platform designed to streamline project discovery, team formation, supervision, and approval workflows for university courses.
+<img src="https://img.shields.io/badge/Software_Engineering-7AA2F7?style=flat-square" alt="Software Engineering"/>
+<img src="https://img.shields.io/badge/In_Development-F776C6?style=flat-square" alt="In Development"/>
 
-- Project discovery and structured proposals.
-- Student profiles and team formation.
-- Supervisor and instructor approval workflows.
-- Configurable course administration.
-- Requirements engineering, software architecture, hazard analysis, and verification and validation.
+<p>Configurable university capstone management platform for project discovery, team formation, and supervision.</p>
 
-`React` `TypeScript` `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Material UI` `Vite`
+<strong>Full-stack · Software Architecture</strong>
 
----
+<p><code>React</code> <code>TypeScript</code> <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>SQLAlchemy</code> <code>Material UI</code> <code>Vite</code></p>
 
-### Chess Engine
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-F776C6?style=flat-square)
-![Algorithms](https://img.shields.io/badge/Algorithms-7AA2F7?style=flat-square)
+<h3>Chess Engine</h3>
 
-A chess application integrating a Unity interface, a C++ search engine, and neural network experimentation.
+<img src="https://img.shields.io/badge/Artificial_Intelligence-F776C6?style=flat-square" alt="Artificial Intelligence"/>
+<img src="https://img.shields.io/badge/Algorithms-7AA2F7?style=flat-square" alt="Algorithms"/>
 
-- Evaluated chess positions up to depth 8.
-- Reduced position searches from over 85 billion to approximately 35,000 nodes.
-- Implemented Minimax, Alpha-Beta Pruning, and Zobrist Hashing.
-- Experimented with LSTM neural networks using 400,000+ chess games.
-- Evaluated engine performance against Stockfish.
+<p>Optimized chess AI using Minimax, Alpha-Beta Pruning, Zobrist Hashing, and LSTM networks.</p>
 
-`C++` `C#` `Unity` `Python` `TensorFlow` `NumPy` `MongoDB`
+<strong>Depth 8 · 400,000+ games · 35,000 nodes</strong>
 
----
+<p><code>C++</code> <code>C#</code> <code>Unity</code> <code>Python</code> <code>TensorFlow</code> <code>NumPy</code> <code>MongoDB</code></p>
 
-### CodePalz
+</td>
+<td width="50%" valign="top">
 
-![Full Stack](https://img.shields.io/badge/Full--Stack_Development-7AA2F7?style=flat-square)
-![Web Application](https://img.shields.io/badge/Web_Application-F776C6?style=flat-square)
+<h3>CodePalz</h3>
 
-A full-stack web application connecting developers and enabling real-time project collaboration.
+<img src="https://img.shields.io/badge/Full--Stack_Development-7AA2F7?style=flat-square" alt="Full Stack"/>
+<img src="https://img.shields.io/badge/Web_Application-F776C6?style=flat-square" alt="Web Application"/>
 
-- Responsive React and Tailwind CSS interface.
-- RESTful backend architecture.
-- Secure JWT authentication.
-- MongoDB database integration.
+<p>Full-stack web application connecting developers for real-time project collaboration.</p>
 
-`React` `Node.js` `Express.js` `JavaScript` `MongoDB` `Tailwind CSS`
+<strong>REST APIs · JWT · Responsive UI</strong>
+
+<p><code>React</code> <code>Node.js</code> <code>Express.js</code> <code>JavaScript</code> <code>MongoDB</code> <code>Tailwind CSS</code></p>
+
+</td>
+</tr>
+</table>
 
 ## Tech Stack
 
