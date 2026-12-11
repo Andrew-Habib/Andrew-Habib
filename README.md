@@ -3,15 +3,17 @@
 
 # Andrew Habib
 
-**Software Engineering · Applied AI · Cloud & MLOps**
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F776C6&center=true&vCenter=true&width=600&lines=Software+Engineering;Artificial+Intelligence+%26+Machine+Learning;Full-Stack+Development;Cloud+Computing+%26+MLOps)](https://github.com/Andrew-Habib)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1A1B26?style=for-the-badge&logo=linkedin&logoColor=7AA2F7)](https://linkedin.com/in/andrew-habib1)
-[![Email](https://img.shields.io/badge/Email-1A1B26?style=for-the-badge&logo=gmail&logoColor=F776C6)](mailto:andrew9ca@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-1A1B26?style=for-the-badge&logo=github&logoColor=C0CAF5)](https://github.com/Andrew-Habib)
+**Applied AI Intern @ Ericsson · Software Engineering @ McMaster**
 
-![Divider](https://img.shields.io/badge/━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━-F776C6?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-24283B?style=for-the-badge&logo=linkedin&logoColor=7AA2F7)](https://linkedin.com/in/andrew-habib1)
+[![Email](https://img.shields.io/badge/Email-24283B?style=for-the-badge&logo=gmail&logoColor=F776C6)](mailto:andrew9ca@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-24283B?style=for-the-badge&logo=github&logoColor=7AA2F7)](https://github.com/Andrew-Habib)
 
 </div>
+
+---
 
 ## About Me
 
@@ -216,17 +218,16 @@ A full-stack web application connecting developers and enabling real-time projec
 
 `React Testing Library` `MSW` `HTTPX` `Ruff` `mypy` `uv` `Windows Terminal` `Microsoft Excel`
 
-## GitHub Statistics
+## GitHub Statistics & Achievements
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Andrew-Habib&show_icons=true&theme=tokyonight&hide_border=true&title_color=F776C6&icon_color=7AA2F7&include_all_commits=true" alt="GitHub Statistics" width="49%" />
+![GitHub Activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Andrew-Habib&theme=radical)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andrew-Habib&layout=compact&theme=tokyonight&hide_border=true&title_color=F776C6&langs_count=8" alt="Top Languages" width="40%" />
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Andrew-Habib&theme=radical)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Andrew-Habib&theme=radical)
 
-<img src="https://streak-stats.demolab.com/?user=Andrew-Habib&theme=tokyonight&hide_border=true&ring=F776C6&fire=F776C6&currStreakLabel=7AA2F7" alt="GitHub Streak" width="60%" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Andrew-Habib&bg_color=1A1B26&color=C0CAF5&line=F776C6&point=7AA2F7&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity" width="95%" />
+![GitHub Trophies](https://gitshine.com/trophy?username=Andrew-Habib&theme=radical&no-frame=true&no-bg=false&column=4&margin-w=10&margin-h=10)
 
 </div>
 
