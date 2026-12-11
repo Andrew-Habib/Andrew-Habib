@@ -23,9 +23,6 @@ Final-year Software Engineering student at McMaster University and Applied AI In
 **Currently building:** Enterprise MLOps applications & Keystone  
 **Interests:** Artificial Intelligence, Distributed Systems, Chess, Soccer & Gaming
 
-![Education](https://img.shields.io/badge/McMaster_University-Class_of_2027-7AA2F7?style=flat-square&labelColor=1A1B26)
-![GPA](https://img.shields.io/badge/GPA-3.9%2F4.0-F776C6?style=flat-square&labelColor=1A1B26)
-
 ## Experience
 
 | Organization & Role | Timeline | Focus |
